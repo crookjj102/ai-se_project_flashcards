@@ -1,0 +1,6 @@
+.bg-image-example {
+  width: 600px;
+  height: 420px;
+  background-repeat: no-repeat;
+  background-image: url("");
+}
