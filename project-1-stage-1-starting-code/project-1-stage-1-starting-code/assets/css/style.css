@@ -6,6 +6,7 @@
   max-width: 1440px;
   text-decoration: none;
   margin-top: 20px;
+  color: #000000;
 }
 
 header {
@@ -23,9 +24,23 @@ header {
   margin-bottom: 60px;
 }
 
+.nav {
+  list-style: none;
+  display: flex;
+}
+
 .header__links {
   display: flex;
   list-style: none;
+  gap: 20;
+}
+
+/* (2) - Navigation links */
+.nav-link {
+  font-weight: 500;
+  font-size: 16px;
+  padding: 20px;
+  border-width: 0;
 }
 
 .deck-row {
@@ -37,7 +52,7 @@ header {
 
 .deck-list {
   list-style: none;
-  display: flex;
+  display: contents;
   justify-content: center;
   flex-wrap: wrap;
 }
@@ -47,14 +62,6 @@ header {
   height: 205px;
   margin: 20px;
   border-radius: 20px;
-  border-width: 0;
-}
-
-/* (2) - Navigation links */
-.nav-link {
-  font-weight: 500;
-  font-size: 16px;
-  gap: 20;
   border-width: 0;
 }
 
