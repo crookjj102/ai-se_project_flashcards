@@ -1,3 +1,110 @@
 .page {
   background-color: #ececec;
+  font-family: Inter, sans-serif;
+  /* color: #333; */
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  /* justify-content: space-between; */
+  align-items: baseline;
+}
+
+/* (1) - "Flash Cards" */
+.flash-cards-title {
+  font-weight: 900;
+  font-size: 24px;
+  letter-spacing: -0.24px;
+  padding: 20px 40px 60px;
+}
+
+.deck-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.deck {
+  width: 325px;
+  height: 205px;
+  margin: 20px;
+  border-radius: 20px;
+  border-width: 0;
+}
+
+/* (2) - Navigation links */
+.nav-link {
+  font-weight: 500;
+  font-size: 16px;
+  gap: 20;
+  margin-left: auto;
+  border-width: 0;
+  /* justify-content: flex-end; */
+}
+
+/* (3) - "My Decks" */
+.my-decks-title {
+  font-weight: 700;
+  font-size: 40px;
+}
+
+/* (4) - Deck titles */
+.deck-title {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* (5) - Card counts */
+.card-count {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.2;
+}
+
+/* (6) - "+ New Deck" */
+.new-deck-button {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.2;
+  color: #1a1a1a80;
+}
+
+/* (7) - Footer text */
+.footer {
+  font-weight: 400;
+  font-size: 16px;
+  letter-spacing: -0.16px;
+  color: #00000080;
+  margin: 40px 32px;
+}
+
+.basicHTML {
+  background-color: #64d583;
+}
+
+.gitCommands {
+  background-color: #91a8f9;
+}
+
+.agile {
+  background-color: #ee92d7;
+}
+
+.spanish {
+  background-color: #aa8ef0;
+}
+
+.physics {
+  background-color: #ee955e;
+}
+
+.socialStudies {
+  background-color: #f5d770;
+}
+
+.newDeck {
+  background-color: #d9d9d9;
 }

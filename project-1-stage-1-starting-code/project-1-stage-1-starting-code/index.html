@@ -9,6 +9,12 @@
       name="description"
       content="A simple flashcard website for TripleTen's AI SWE course."
     />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
     <meta
       name="keywords"
       content="flashcard, software engineering, swe, ai, Joshua Crook"
@@ -18,8 +24,27 @@
     <link rel="stylesheet" href="./assets/css/style.css" />
   </head>
   <body class="page">
-    <header class="header"></header>
-    <main class="page__main-content"></main>
-    <footer class="footer"></footer>
+    <header class="header flash-cards-title">
+      Flash Cards
+      <a class="navContainer">
+        <button class="nav-link">My Decks</button>
+        <button class="nav-link">About</button>
+      </a>
+    </header>
+
+    <main class="page__main-content">
+      <h2 class="flash-cards-title">My Decks</h2>
+      <ul class="deck-list">
+        <li><button class="deck basicHTML">Basic HTML Tags</button></li>
+        <li><button class="deck gitCommands">Git Commands</button></li>
+        <li>
+          <button class="deck agile">Agile Development Terminology</button>
+        </li>
+        <li><button class="deck spanish">Spanish Words</button></li>
+        <li><button class="deck physics">Physics Terminology</button></li>
+        <li><button class="deck socialStudies">Social Studies Exam</button></li>
+      </ul>
+    </main>
+    <footer class="footer">© 2026 Joshua Crook</footer>
   </body>
 </html>
