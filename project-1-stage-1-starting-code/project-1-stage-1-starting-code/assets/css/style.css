@@ -4,6 +4,8 @@
   box-sizing: border-box;
   padding: 20px 40px;
   max-width: 1440px;
+  text-decoration: none;
+  margin-top: 20px;
 }
 
 header {
@@ -23,6 +25,7 @@ header {
 
 .header__links {
   display: flex;
+  list-style: none;
 }
 
 .deck-row {
