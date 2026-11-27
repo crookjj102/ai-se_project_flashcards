@@ -4,11 +4,22 @@
   /* color: #333; */
 }
 
-.header {
+header {
   display: flex;
   flex-direction: row;
-  /* justify-content: space-between; */
+  justify-content: space-between;
   align-items: baseline;
+}
+
+.header__title {
+  display: flex;
+  /* align-items: baseline; */
+}
+
+.header__links {
+  display: flex;
+  /* align-items: baseline; */
+  /* justify-content: flex-end; */
 }
 
 /* (1) - "Flash Cards" */
@@ -39,7 +50,7 @@
   font-weight: 500;
   font-size: 16px;
   gap: 20;
-  margin-left: auto;
+  /* margin-left: auto; */
   border-width: 0;
   /* justify-content: flex-end; */
 }
