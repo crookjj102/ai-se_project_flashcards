@@ -13,13 +13,10 @@ header {
 
 .header__title {
   display: flex;
-  /* align-items: baseline; */
 }
 
 .header__links {
   display: flex;
-  /* align-items: baseline; */
-  /* justify-content: flex-end; */
 }
 
 /* (1) - "Flash Cards" */
