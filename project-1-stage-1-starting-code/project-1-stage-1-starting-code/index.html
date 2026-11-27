@@ -32,17 +32,38 @@
       </a>
     </header>
     <main class="page__main-content">
-      <h2 class="flash-cards-title">My Decks</h2>
-      <ul class="deck-list">
-        <li><button class="deck basicHTML">Basic HTML Tags</button></li>
-        <li><button class="deck gitCommands">Git Commands</button></li>
-        <li>
-          <button class="deck agile">Agile Development Terminology</button>
-        </li>
-        <li><button class="deck spanish">Spanish Words</button></li>
-        <li><button class="deck physics">Physics Terminology</button></li>
-        <li><button class="deck socialStudies">Social Studies Exam</button></li>
-      </ul>
+      <section id="decks">
+        <h2 class="my-decks-title">My Decks</h2>
+        <div class="deck-row">
+          <ul class="deck-list">
+            <li>
+              <button class="deck deck-title basicHTML">Basic HTML Tags</button>
+            </li>
+            <li>
+              <button class="deck deck-title gitCommands">Git Commands</button>
+            </li>
+            <li>
+              <button class="deck deck-title agile">
+                Agile Development Terminology
+              </button>
+            </li>
+            <li>
+              <button class="deck deck-title spanish">Spanish Words</button>
+            </li>
+            <li>
+              <button class="deck deck-title physics">
+                Physics Terminology
+              </button>
+            </li>
+            <li>
+              <button class="deck deck-title socialStudies">
+                Social Studies Exam
+              </button>
+            </li>
+          </ul>
+          <button class="deck newDeck new-deck-button">+ New Deck</button>
+        </div>
+      </section>
     </main>
     <footer class="footer">© 2026 Joshua Crook</footer>
   </body>
