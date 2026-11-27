@@ -1,7 +1,9 @@
 .page {
   background-color: #ececec;
   font-family: Inter, sans-serif;
-  /* color: #333; */
+  box-sizing: border-box;
+  padding: 20px 40px;
+  max-width: 1440px;
 }
 
 header {
@@ -13,18 +15,14 @@ header {
 
 .header__title {
   display: flex;
+  font-weight: 900;
+  font-size: 24px;
+  letter-spacing: -0.24px;
+  margin-bottom: 60px;
 }
 
 .header__links {
   display: flex;
-}
-
-/* (1) - "Flash Cards" */
-.flash-cards-title {
-  font-weight: 900;
-  font-size: 24px;
-  letter-spacing: -0.24px;
-  padding: 20px 40px 60px;
 }
 
 .deck-list {
@@ -47,9 +45,7 @@ header {
   font-weight: 500;
   font-size: 16px;
   gap: 20;
-  /* margin-left: auto; */
   border-width: 0;
-  /* justify-content: flex-end; */
 }
 
 /* (3) - "My Decks" */
@@ -63,6 +59,7 @@ header {
   font-size: 24px;
   font-weight: 700;
   line-height: 1.2;
+  margin-bottom: 40px;
 }
 
 /* (5) - Card counts */
