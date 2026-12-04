@@ -37,35 +37,56 @@
     </header>
     <main class="page__main-content">
       <section id="decks">
-        <h2 class="my-decks-title">My Decks</h2>
-        <div class="deck-row">
-          <ul class="deck-list">
+        <h2 class="decks__title">My Decks</h2>
+        <div class="decks__row">
+          <ul class="decks__list">
             <li>
-              <button class="deck deck-title basicHTML">Basic HTML Tags</button>
+              <div class="deck deck_color_green" role="button">
+                <h1 href="#" class="deck__title">Basic HTML Tags</h1>
+                <div class="deck__row">
+                  <span class="deck__count">n cards</span>
+                  <button class="deck__delete-btn" aria-label="Delete deck"></button>
+                </div>
+              </div>
             </li>
             <li>
-              <button class="deck deck-title gitCommands">Git Commands</button>
+              <div class="deck deck_color_blue" role="button">
+                <h1 href="#" class="deck__title">Foo</h1>
+                <div class="deck__row">
+                  <span class="deck__count">n cards</span>
+                  <button class="deck__delete-btn" aria-label="Delete deck"></button>
+                </div>
+              </div>
             </li>
             <li>
-              <button class="deck deck-title agile">
-                Agile Development Terminology
-              </button>
+              <div class="deck deck_color_pink" role="button">
+                <h1 href="#" class="deck__title">Bar</h1>
+                <div class="deck__row">
+                  <span class="deck__count">n cards</span>
+                  <button class="deck__delete-btn" aria-label="Delete deck"></button>
+                </div>
+              </div>
             </li>
             <li>
-              <button class="deck deck-title spanish">Spanish Words</button>
+              <div class="deck deck_color_purple" role="button">
+                <h1 href="#" class="deck__title">Ninja</h1>
+                <div class="deck__row">
+                  <span class="deck__count">n cards</span>
+                  <button class="deck__delete-btn" aria-label="Delete deck"></button>
+                </div>
+              </div>
             </li>
             <li>
-              <button class="deck deck-title physics">
-                Physics Terminology
-              </button>
-            </li>
-            <li>
-              <button class="deck deck-title socialStudies">
-                Social Studies Exam
-              </button>
+              <div class="deck deck_color_orange" role="button">
+                <h1 href="#" class="deck__title">Pirate</h1>
+                <div class="deck__row">
+                  <span class="deck__count">n cards</span>
+                  <button class="deck__delete-btn" aria-label="Delete deck"></button>
+                </div>
+              </div>
             </li>
           </ul>
-          <button class="deck newDeck new-deck-button">+ New Deck</button>
+          <button class="decks__new-deck-button">+ New Deck</button>
         </div>
       </section>
     </main>

@@ -52,18 +52,55 @@
   border-width: 0;
 }
 
-.deck-row {
+.decks {
+  /* display: flex; */
+  /* flex-direction: column; */
+  /* justify-content: center; */
+
+}
+
+/* (3) - "My Decks" */
+.decks__title {
+  font-weight: 700;
+  font-size: 40px;
+  margin-top: 0px;
+  margin-bottom: 40px;
+}
+
+.decks__row {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 20px;
 }
 
-.deck-list {
+.decks__list{
   list-style: none;
   display: contents;
   justify-content: center;
   flex-wrap: wrap;
+}
+
+/* (6) - "+ New Deck" */
+.decks__new-deck-button {
+  width: 325px;
+  height: 205px;
+  margin: 20px;
+  border-radius: 20px;
+  border-width: 0;
+  padding:20px;
+
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.2;
+  color: #1a1a1a80;
+  background-color: #D9D9D9;
+
+  cursor: pointer;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .deck {
@@ -72,35 +109,75 @@
   margin: 20px;
   border-radius: 20px;
   border-width: 0;
-}
-
-/* (3) - "My Decks" */
-.my-decks-title {
-  font-weight: 700;
-  font-size: 40px;
-  margin-bottom: 40px;
+  /* Placeholder */
+  /* background-color: #64d583;  */
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 /* (4) - Deck titles */
-.deck-title {
+.deck__title {
   font-size: 24px;
   font-weight: 700;
   line-height: 1.2;
+  padding: 20px;
+}
+
+/* holds the trash button and number of cards */
+.deck__row {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding:20px;
+   width: 285px;
 }
 
 /* (5) - Card counts */
-.card-count {
+.deck__count {
   font-weight: 400;
   font-size: 16px;
   line-height: 1.2;
 }
 
-/* (6) - "+ New Deck" */
-.new-deck-button {
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 1.2;
-  color: #1a1a1a80;
+.deck__delete-btn{
+  height: 24px;
+  width: 24px;
+  /* Placeholder */
+  background-color: transparent; 
+  background-image: url("../images/delete.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: none;
+  cursor: pointer;
+  opacity:50%;
+}
+
+.deck_color_green{
+  background-color: #64d583
+}
+
+.deck_color_blue{
+  background-color: #91A8F9
+}
+
+.deck_color_pink{
+  background-color: #EE92D7
+}
+
+.deck_color_purple{
+  background-color: #AA8EF0
+}
+
+.deck_color_orange{
+  background-color: #EE955E
+}
+
+.deck_color_yellow{
+  background-color: #F5D770
 }
 
 /* (7) - Footer text */
@@ -110,32 +187,4 @@
   letter-spacing: -0.16px;
   color: #00000080;
   margin: 40px 32px;
-}
-
-.basicHTML {
-  background-color: #64d583;
-}
-
-.gitCommands {
-  background-color: #91a8f9;
-}
-
-.agile {
-  background-color: #ee92d7;
-}
-
-.spanish {
-  background-color: #aa8ef0;
-}
-
-.physics {
-  background-color: #ee955e;
-}
-
-.socialStudies {
-  background-color: #f5d770;
-}
-
-.newDeck {
-  background-color: #d9d9d9;
 }
