@@ -229,7 +229,7 @@
   gap: 20px;
 }
 
-.deck_carousel {
+.carousel__card {
   width: 440px;
   height: 300px;
   margin: 20px;
@@ -244,7 +244,7 @@
   margin-bottom: 24px;
 }
 
-.deck_carousel__title {
+.carousel__card-text {
   font-weight: 700;
   font-size: 32px;
   line-height: 1.2;
