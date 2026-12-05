@@ -26,6 +26,7 @@
   <body class="page">
     <header class="header">
       <h1 class="header__title">
+        <!-- put a link here so you could get back to main -->
         <a class="header__link" href="./index.html">Flash Cards</a>
       </h1>
       <nav class="nav">
@@ -35,8 +36,31 @@
         </ul>
       </nav>
     </header>
-    <main class="page__main-content">
-      
+    <main class="page__main-content_location_carousel">
+      <section id="carousel" class="carousel">
+        <h2 class="carousel__title">HTML Tags Deck 1/10</h2>
+
+        <div class="carousel__row">
+          <button
+            type="button"
+            aria-label="Go to previous card in deck"
+            class="carousel__btn carousel__btn_type_left carousel__btn_disabled"
+        ></button>
+          <div class="deck_carousel deck_color_green" role="button">
+            <p class="deck__title">Basic HTML Tags</p>
+          </div>
+          <button
+            type="button"
+            aria-label="Go to next card in deck"
+            class="carousel__btn carousel__btn_type_right"
+          ></button>
+        </div>
+        <button
+          type="button"
+          aria-label="Flip the Deck"
+          class="carousel__btn carousel__btn_type_flip"
+        ></button>
+      </section>
     </main>
     <footer class="footer">© 2026 Joshua Crook</footer>
   </body>
