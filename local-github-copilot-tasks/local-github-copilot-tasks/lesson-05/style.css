@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 2rem;
+}
+
+.gallery {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.gallery__title {
+  margin-top: 0;
+}
+
+.gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 4px rgb(0 0 0 / 0.1);
+}
+
+.card__name {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin: 0 0 0.5rem;
+}
+
+/* Bug 2: class name uses -- modifier (not BEM __) so this rule never applies */
+.card__price {
+  font-size: 1rem;
+  color: #2e7d32;
+  font-weight: bold;
+  margin: 0 0 0.5rem;
+}
+
+.card__status {
+  font-size: 0.85rem;
+  color: #888;
+  margin: 0;
+}
+
+.card__status_out {
+  color: #c62828;
+}
+
+.gallery__footer {
+  border-top: 1px solid #ddd;
+  padding-top: 1rem;
+}
+
+.gallery__total {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+#result {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border-radius: 4px;
+  font-weight: bold;
+  min-height: 1.2rem;
+}

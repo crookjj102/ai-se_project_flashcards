@@ -1,0 +1,99 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 2rem;
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.page__title {
+  margin-top: 0;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+  list-style: none;
+  gap: 20px;
+}
+
+.card {
+  flex: 1 1 260px;
+  background: white;
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+}
+
+.card__image {
+  width: 100%;
+  display: block;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+}
+
+.card__title {
+  font-size: 1.1rem;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.card__description {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+
+.card__price {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #2e7d32;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.card__button {
+  display: block;
+  width: 100%;
+  padding: 0.6rem;
+  font-size: 1rem;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.card__button:hover {
+  background: #555;
+}
+
+#check-btn {
+  display: block;
+  margin-top: 2rem;
+  padding: 0.6rem 1.5rem;
+  font-size: 1rem;
+  background: #1565c0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#check-btn:hover {
+  background: #1976d2;
+}
+
+#result {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 4px;
+  font-weight: bold;
+  min-height: 1.2rem;
+}

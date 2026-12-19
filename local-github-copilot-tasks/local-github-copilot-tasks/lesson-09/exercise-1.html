@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 1 — Grid Layout</title>
+    <link rel="stylesheet" href="exercise-1.css" />
+  </head>
+  <body>
+    <div class="page">
+      <h1 class="page__title">Dashboard Layout</h1>
+      <div class="layout">
+        <header class="layout__header">
+          <span class="layout__label">Header</span>
+        </header>
+        <aside class="layout__sidebar">
+          <span class="layout__label">Sidebar</span>
+        </aside>
+        <main class="layout__main">
+          <span class="layout__label">Main Content</span>
+        </main>
+        <footer class="layout__footer">
+          <span class="layout__label">Footer</span>
+        </footer>
+      </div>
+      <div id="result"></div>
+      <button id="check-btn">Check my work</button>
+    </div>
+    <script>
+      function rot13(str) {
+        return str.replace(/[a-zA-Z]/g, (char) => {
+          const base = char >= "a" ? 97 : 65;
+          return String.fromCharCode(((char.charCodeAt(0) - base + 13) % 26) + base);
+        });
+      }
+
+      document.getElementById("check-btn").addEventListener("click", () => {
+        const resultEl = document.getElementById("result");
+        const sidebar = document.querySelector(".layout__sidebar");
+        const main = document.querySelector(".layout__main");
+        let fixed = false;
+
+        if (sidebar && main) {
+          const sidebarRect = sidebar.getBoundingClientRect();
+          const mainRect = main.getBoundingClientRect();
+          const sameRow = Math.abs(sidebarRect.top - mainRect.top) <= 10;
+          const mainIsRight = mainRect.left >= sidebarRect.right - 5;
+          fixed = sameRow && mainIsRight;
+        }
+
+        if (fixed) {
+          const _code = rot13(
+            [71, 82, 73, 68, 65, 82, 69, 65]
+              .map((c) => String.fromCharCode(c))
+              .join("")
+          );
+          resultEl.textContent = `Fixed! Your verification code is: ${_code}`;
+          resultEl.style.background = "#e8f5e9";
+          resultEl.style.color = "#2e7d32";
+        } else {
+          resultEl.textContent =
+            "Still needs work: the main content area is not in the correct position.";
+          resultEl.style.background = "#ffebee";
+          resultEl.style.color = "#c62828";
+        }
+      });
+    </script>
+  </body>
+</html>

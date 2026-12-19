@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 2 — Absolute Positioning</title>
+    <link rel="stylesheet" href="exercise-2.css" />
+  </head>
+  <body>
+    <div class="page">
+      <h1 class="page__title">Shopping Cart</h1>
+      <ul class="products">
+        <li class="product-card">
+          <img
+            class="product-card__image"
+            src="https://placehold.co/300x160/1878dc/ffffff?text=Headphones"
+            alt="Wireless Headphones"
+          />
+          <button class="product-card__delete" aria-label="Remove">✕</button>
+          <div class="product-card__body">
+            <h2 class="product-card__title">Wireless Headphones</h2>
+            <p class="product-card__price">$49.00</p>
+          </div>
+        </li>
+        <li class="product-card">
+          <img
+            class="product-card__image"
+            src="https://placehold.co/300x160/328f51/ffffff?text=USB+Hub"
+            alt="USB-C Hub"
+          />
+          <button class="product-card__delete" aria-label="Remove">✕</button>
+          <div class="product-card__body">
+            <h2 class="product-card__title">USB-C Hub</h2>
+            <p class="product-card__price">$35.00</p>
+          </div>
+        </li>
+        <li class="product-card">
+          <img
+            class="product-card__image"
+            src="https://placehold.co/300x160/8754fd/ffffff?text=Keyboard"
+            alt="Mechanical Keyboard"
+          />
+          <button class="product-card__delete" aria-label="Remove">✕</button>
+          <div class="product-card__body">
+            <h2 class="product-card__title">Mechanical Keyboard</h2>
+            <p class="product-card__price">$110.00</p>
+          </div>
+        </li>
+      </ul>
+      <div id="result"></div>
+      <button id="check-btn">Check my work</button>
+    </div>
+    <script>
+      function rot13(str) {
+        return str.replace(/[a-zA-Z]/g, (char) => {
+          const base = char >= "a" ? 97 : 65;
+          return String.fromCharCode(((char.charCodeAt(0) - base + 13) % 26) + base);
+        });
+      }
+
+      document.getElementById("check-btn").addEventListener("click", () => {
+        const resultEl = document.getElementById("result");
+        const cards = document.querySelectorAll(".product-card");
+        const deleteButtons = document.querySelectorAll(".product-card__delete");
+        let fixed = true;
+
+        deleteButtons.forEach((btn, i) => {
+          const cardRect = cards[i].getBoundingClientRect();
+          const btnRect = btn.getBoundingClientRect();
+          if (
+            btnRect.right > cardRect.right + 5 ||
+            btnRect.left < cardRect.left - 5 ||
+            btnRect.top < cardRect.top - 5 ||
+            btnRect.bottom > cardRect.bottom + 5
+          ) {
+            fixed = false;
+          }
+        });
+
+        if (fixed) {
+          const _code = rot13(
+            [65, 66, 83, 79, 76, 85, 84, 69]
+              .map((c) => String.fromCharCode(c))
+              .join("")
+          );
+          resultEl.textContent = `Fixed! Your verification code is: ${_code}`;
+          resultEl.style.background = "#e8f5e9";
+          resultEl.style.color = "#2e7d32";
+        } else {
+          resultEl.textContent =
+            "Still needs work: the delete buttons are not positioned within their cards.";
+          resultEl.style.background = "#ffebee";
+          resultEl.style.color = "#c62828";
+        }
+      });
+    </script>
+  </body>
+</html>

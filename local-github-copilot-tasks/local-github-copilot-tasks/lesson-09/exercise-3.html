@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 3 — Ternary Expression</title>
+    <link rel="stylesheet" href="exercise-3.css" />
+  </head>
+  <body>
+    <div class="page">
+      <h1 class="page__title">Product Availability</h1>
+      <ul class="product-list" id="product-list"></ul>
+      <div id="result"></div>
+      <button id="check-btn">Check my work</button>
+    </div>
+    <script src="exercise-3.js"></script>
+    <script>
+      function rot13(str) {
+        return str.replace(/[a-zA-Z]/g, (char) => {
+          const base = char >= "a" ? 97 : 65;
+          return String.fromCharCode(((char.charCodeAt(0) - base + 13) % 26) + base);
+        });
+      }
+
+      document.getElementById("check-btn").addEventListener("click", () => {
+        const resultEl = document.getElementById("result");
+        const items = document.querySelectorAll(".product-item");
+
+        if (items.length === 0) {
+          resultEl.textContent =
+            "No products found. Make sure exercise-3.js is loading correctly.";
+          resultEl.style.background = "#ffebee";
+          resultEl.style.color = "#c62828";
+          return;
+        }
+
+        let fixed = true;
+        items.forEach((item) => {
+          const stock = parseInt(item.dataset.stock);
+          const statusEl = item.querySelector(".product-item__status");
+          const expected = stock === 0 ? "Out of Stock" : "In Stock";
+          if (statusEl.textContent.trim() !== expected) {
+            fixed = false;
+          }
+        });
+
+        if (fixed) {
+          const _code = rot13(
+            [84, 69, 82, 78, 65, 82, 89]
+              .map((c) => String.fromCharCode(c))
+              .join("")
+          );
+          resultEl.textContent = `Fixed! Your verification code is: ${_code}`;
+          resultEl.style.background = "#e8f5e9";
+          resultEl.style.color = "#2e7d32";
+        } else {
+          resultEl.textContent =
+            "Still needs work: some products show the wrong stock status.";
+          resultEl.style.background = "#ffebee";
+          resultEl.style.color = "#c62828";
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Cards</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <h1 class="page__title">Our Products</h1>
+      <ul class="cards" id="cards-container">
+        <li class="card">
+          <img
+            class="card__image"
+            src="https://placehold.co/400x200/e8e8e8/555?text=Headphones"
+            alt="Wireless Headphones"
+          />
+          <h2 class="card__title">Wireless Headphones</h2>
+          <p class="card__description">Great sound.</p>
+          <p class="card__price">$49.00</p>
+          <button class="card__button">Add to Cart</button>
+        </li>
+        <li class="card">
+          <img
+            class="card__image"
+            src="https://placehold.co/400x200/e8e8e8/555?text=Hub"
+            alt="USB-C Hub"
+          />
+          <h2 class="card__title">USB-C Hub</h2>
+          <p class="card__description">
+            7-in-1 hub with HDMI, USB-A, SD card reader, and 100W pass-through
+            charging. Compatible with all USB-C laptops.
+          </p>
+          <p class="card__price">$35.00</p>
+          <button class="card__button">Add to Cart</button>
+        </li>
+        <li class="card">
+          <img
+            class="card__image"
+            src="https://placehold.co/400x200/e8e8e8/555?text=Keyboard"
+            alt="Mechanical Keyboard"
+          />
+          <h2 class="card__title">Mechanical Keyboard</h2>
+          <p class="card__description">
+            Compact TKL layout with tactile switches and per-key RGB lighting.
+            Built for developers who demand precision and speed. Includes a
+            detachable USB-C cable, six additional switch types, and a keycap
+            puller. Compatible with Windows and macOS out of the box.
+          </p>
+          <p class="card__price">$110.00</p>
+          <button class="card__button">Add to Cart</button>
+        </li>
+      </ul>
+      <div id="result"></div>
+      <button id="check-btn">Check my work</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
