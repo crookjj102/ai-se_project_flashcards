@@ -1,5 +1,8 @@
 function getStudentReport(arr) {
+  if (!Array.isArray(arr)) return null;
+
   const result = [];
+  
 
   for (let i = 0; i < arr.length; i++) {
     const el = arr[i];
@@ -80,3 +83,4 @@ if (failed.length > 0) {
   );
   console.log(`✅ All ${passed} tests passed! Verification code: ${_code}`);
 }
+

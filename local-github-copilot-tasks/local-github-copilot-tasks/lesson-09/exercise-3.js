@@ -8,7 +8,7 @@ const products = [
 const list = document.getElementById("product-list");
 
 products.forEach((product) => {
-  const status = product.stock === 0 ? "In Stock" : "Out of Stock";
+  const status = product.stock === 0 ? "Out of Stock":"In Stock";
 
   const item = document.createElement("li");
   item.className = "product-item";

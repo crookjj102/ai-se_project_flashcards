@@ -27,6 +27,7 @@ body {
   background: white;
   border-radius: 12px;
   overflow: hidden;
+  position: relative;
   box-shadow: 0 0 0.5px 0 rgb(0 0 0 / 0.3), 0 1px 3px 0 rgb(0 0 0 / 0.15);
 }
 
@@ -94,3 +95,4 @@ body {
   font-weight: bold;
   min-height: 1.2rem;
 }
+
