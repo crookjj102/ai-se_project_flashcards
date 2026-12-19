@@ -1,5 +1,9 @@
 import { decks } from "./decks.js";
 
+function getDeckNameAndCount(deck, currentIndex) {
+  return `${deck.name} · ${currentIndex + 1}/${deck.cards.length}`;
+}
+
 // Write your code here
 
 console.log(getDeckNameAndCount(decks[0], 1));
