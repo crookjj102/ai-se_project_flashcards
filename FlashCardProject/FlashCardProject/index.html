@@ -22,6 +22,7 @@
     <link rel="icon" type="image/png" href="./favicon.ico" />
     <link rel="stylesheet" href="./assets/vendor/normalize.css" />
     <link rel="stylesheet" href="./assets/css/style.css" />
+    <script type="module" src="./assets/js/index.js" defer></script>
   </head>
   <body class="page">
     <header class="header">
@@ -43,6 +44,18 @@
         <h2 class="decks__title">My Decks</h2>
         <div class="decks__row">
           <ul class="decks__list">
+            <template>
+              <li>
+              <div class="deck deck_color_green" role="button">
+                <p class="deck__title"></p>
+                <div class="deck__row">
+                  <span class="deck__count"></span>
+                  <button class="deck__delete-btn" aria-label="Delete deck" type="button"></button>
+                </div>
+              </div>
+              </li>
+            </template>
+            <!--
             <li>
               <div class="deck deck_color_green" role="button">
                 <p class="deck__title">Basic HTML Tags</p>
@@ -88,6 +101,7 @@
                 </div>
               </div>
             </li>
+          -->
           </ul>
           <button class="decks__new-deck-btn" type="button">+ New Deck</button>
         </div>
