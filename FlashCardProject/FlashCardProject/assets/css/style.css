@@ -343,3 +343,11 @@
   border-radius: 16px;
   display: block;
 }
+
+.not-found {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-top: 100px;
+}
