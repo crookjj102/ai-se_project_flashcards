@@ -124,6 +124,13 @@
   justify-content: space-between;
   flex-direction: column;
   align-items: flex-start;
+  position: relative;
+}
+
+.deck__link { 
+  position: absolute; 
+  inset: 0; 
+  z-index: 1; 
 }
 
 /* (4) - Deck titles */
@@ -153,7 +160,6 @@
 .deck__delete-btn{
   height: 24px;
   width: 24px;
-  /* Placeholder */
   background-color: transparent; 
   background-image: url("../images/delete.svg");
   background-size: contain;
@@ -162,6 +168,7 @@
   border: none;
   cursor: pointer;
   opacity:50%;
+  z-index: 2;
 }
 
 .deck_color_green{
@@ -244,7 +251,7 @@
   flex-direction: column;
   align-items: center;
   margin-bottom: 24px;
-  background-color: #64d583
+  /* background-color: #64d583 */
 }
 
 .carousel__card-text {
@@ -343,6 +350,35 @@
   border-radius: 16px;
   display: block;
 }
+
+.card__carousel_color_green {
+  background-color: #64d583;
+}
+
+.card__carousel_color_blue {
+  background-color: #91a8f9;
+}
+
+.card__carousel_color_pink {
+  background-color: #ee92d7;
+}
+
+.card__carousel_color_purple {
+  background-color: #aa8ef0;
+}
+
+.card__carousel_color_orange {
+  background-color: #ee955e;
+}
+
+.card__carousel_color_yellow {
+  background-color: #f5d770;
+}
+
+.card__carousel_color_white {
+  background-color: #ffffff;
+}
+
 
 .not-found {
   display: flex;

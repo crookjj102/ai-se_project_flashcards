@@ -8,11 +8,12 @@ const deckContainerEl = document.querySelector(".decks__list");
 const homeSection = document.querySelector("#home");
 const carouselSection = document.querySelector("#carousel");
 const notFoundSection = document.querySelector("#not-found");
+ const mainContent = document.querySelector(".page__main-content");
 
 function renderHomeView() {
   homeSection.style.display = "block";
   carouselSection.style.display = "none";
-  notFoundSection.style.display = "none"
+  notFoundSection.style.display = "none";
   function createDeckEl(item) {
     const cloneEl = deckTemplateEl.content.querySelector("li").cloneNode(true);
     const deckEl = cloneEl.querySelector(".deck");
@@ -22,6 +23,9 @@ function renderHomeView() {
     deckEl.classList.add("deck_color_"+hexToString(item.color));
     const cardCountEl = deckEl.querySelector(".deck__count");
       cardCountEl.textContent=item.cards.length;
+    const deckHash = deckEl.querySelector(".deck__link");
+      deckHash.href = `#carousel/${item.id}`;
+
 
     const deleteBtn = cloneEl.querySelector(".deck__delete-btn");
     deleteBtn.addEventListener("click", () => {
@@ -52,17 +56,23 @@ function renderNotFoundView() {
 function router() {
   const hash = window.location.hash.slice(1) || "home";
   // console.log(hash);
+ 
 
   if (hash === "home" || hash === "") {
+    mainContent.classList.remove("page__main-content_location_carousel");
     renderHomeView();
   } 
-  // else if (hash === "carousel") {
-  //   homeSection.style.display = "none";
-  //   carouselSection.style.display = "block";
-  //   notFoundSection.style.display = "none";
-  //   renderCarouselView(images);
-  //} 
+  else if (hash.startsWith("carousel/")) {
+    var deckID = hash.split("/")[1];
+    // console.log(deckID);
+    mainContent.classList.add("page__main-content_location_carousel");
+    homeSection.style.display = "none";
+    carouselSection.style.display = "block";
+    notFoundSection.style.display = "none";
+    renderCarouselView(getDeckByID(deckID));
+  } 
   else {
+    mainContent.classList.remove("page__main-content_location_carousel");
     renderNotFoundView();
   }
 }
