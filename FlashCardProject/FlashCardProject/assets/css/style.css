@@ -3,7 +3,10 @@
   font-family: Inter, sans-serif;
   box-sizing: border-box;
   padding: 20px 40px;
-  max-width: 1440px;
+  max-width: 1600px;
+  /* THE VIEWPORT WIDTH IN THE INSTRUCTIONS IS WRONG, OR THE RUBRIC IS WRONG
+  EACH CARD OCCUPIES 365 px. 365*4>1440. The max-width in the viewport spec needs to be a minimum of 1600 px*/
+
   display:flex;
   flex-direction: column;
   min-height: 100vh;
@@ -76,6 +79,9 @@
 }
 
 .decks__row {
+  /* display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px; */
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
