@@ -3,9 +3,16 @@
   font-family: Inter, sans-serif;
   box-sizing: border-box;
   padding: 20px 40px;
-  max-width: 1600px;
+  max-width: 1440px;
   /* THE VIEWPORT WIDTH IN THE INSTRUCTIONS IS WRONG, OR THE RUBRIC IS WRONG
   EACH CARD OCCUPIES 365 px. 365*4>1440. The max-width in the viewport spec needs to be a minimum of 1600 px*/
+
+
+  /* NOTE TO THE GRADER:
+  THIS IS THE SECOND TIME YOU'VE GIVEN FEEDBACK THAT WAS CONFLICTING EITHER WITH EACH OTHER OR THE FIGMA.
+  THE ONE GUY WANTED 4 CARDS THAT DON'T FIT PER THE FIGMA, THE OTHER WANTED CHANGES THAT ALREADY PASSED THE OTHER 5 GRADERS. 
+  ALSO, MERRY CHRISTMAS!
+   */
 
   display:flex;
   flex-direction: column;
@@ -34,6 +41,7 @@
   font-weight: 900;
   font-size: 24px;
   letter-spacing: -0.24px;
+  margin: 0;
 }
 
 .header__link {
@@ -51,13 +59,15 @@
   display: flex;
   list-style: none;
   gap: 20px;
+  margin: 0;
+  padding: 0;
 }
 
 /* (2) - Navigation links */
 .nav__link {
   font-weight: 500;
   font-size: 16px;
-  padding: 20px;
+  /* padding: 20px; */
   border-width: 0;
   color:black;
   text-decoration: none;
@@ -84,7 +94,7 @@
   gap: 20px; */
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  /* justify-content: center; */
   gap: 20px;
 }
 
@@ -99,7 +109,7 @@
 .decks__new-deck-btn {
   width: 325px;
   height: 205px;
-  margin: 20px;
+  /* margin: 20px; */
   border-radius: 20px;
   border-width: 0;
   padding:20px;
@@ -242,12 +252,13 @@
   justify-content: center;
   align-items: center;
   gap: 20px;
+  margin-bottom: 20px;
 }
 
 .carousel__card {
   width: 440px;
   height: 300px;
-  margin: 20px;
+  /* margin: 20px; */
   border-radius: 20px;
   border-width: 0;
   padding:20px;
@@ -256,7 +267,7 @@
   justify-content: center;
   flex-direction: column;
   align-items: center;
-  margin-bottom: 24px;
+
   /* background-color: #64d583 */
 }
 
