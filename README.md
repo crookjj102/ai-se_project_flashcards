@@ -6,6 +6,8 @@ This repo is my workspace for the **TripleTen AI SWE** course (JavaScript, HTML 
 
 ### FlashCardProject
 
+The site may be viewed at: https://crookjj102.github.io//ai-se_project_flashcards/FlashCardProject/index.html#home
+
 My solution to **Project 1: Flash Cards** (Sprints 1 & 2). A flashcard app built with plain HTML, CSS, and ES modules. The actual project lives in `FlashCardProject/FlashCardProject/` (the outer folder is the project root as provided by the course; the inner folder is the app itself).
 
 **Features:**
